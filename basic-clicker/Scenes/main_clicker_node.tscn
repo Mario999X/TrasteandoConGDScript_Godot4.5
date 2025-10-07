@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdexk0xv2opwx"]
+
+[ext_resource type="Texture2D" uid="uid://4e7fplf3ev6j" path="res://icon.svg" id="1_i0mqv"]
+[ext_resource type="Script" uid="uid://dok363x3bts8i" path="res://Scripts/main_clicker_node.gd" id="1_ig741"]
+
+[node name="MainClickerNode" type="Node2D"]
+script = ExtResource("1_ig741")
+
+[node name="ClickerBtn" type="TextureButton" parent="."]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -64.0
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("1_i0mqv")
+stretch_mode = 0
+
+[connection signal="pressed" from="ClickerBtn" to="." method="_on_clicker_btn_pressed"]

@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://obt7ik5ohuei"]
+
+[ext_resource type="Script" uid="uid://c861dh001ulcv" path="res://Scripts/main_level.gd" id="1_5erdv"]
+[ext_resource type="PackedScene" uid="uid://cdexk0xv2opwx" path="res://Scenes/main_clicker_node.tscn" id="1_q2fht"]
+[ext_resource type="PackedScene" uid="uid://5s6l2ocea7ef" path="res://Scenes/kojima_node.tscn" id="2_ikcpc"]
+
+[node name="MainLevel" type="Node"]
+script = ExtResource("1_5erdv")
+
+[node name="MainClickerNode" parent="." instance=ExtResource("1_q2fht")]
+position = Vector2(975, 969)
+
+[node name="MetalGearsNumber" type="Label" parent="." groups=["text"]]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 164.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KojimasNodes" parent="." instance=ExtResource("2_ikcpc")]
+
+[node name="KojimasProduction" type="Timer" parent="."]
+wait_time = 7.0
+autostart = true
+
+[connection signal="timeout" from="KojimasProduction" to="." method="_on_kojimas_production_timeout"]

@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://5s6l2ocea7ef"]
+
+[ext_resource type="Script" uid="uid://diuixl3dqwyst" path="res://Scripts/kojima_node.gd" id="1_n6ldw"]
+[ext_resource type="Texture2D" uid="uid://4e7fplf3ev6j" path="res://icon.svg" id="1_yqp1y"]
+
+[node name="KojimasNodes" type="Node2D"]
+script = ExtResource("1_n6ldw")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ClickerKojimaBtn" type="TextureButton" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1599.0
+offset_top = 975.0
+offset_right = 1727.0
+offset_bottom = 1103.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.63661504, 0.63661504)
+texture_normal = ExtResource("1_yqp1y")
+
+[node name="KojimasLabel" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 1697.0
+offset_top = 1008.0
+offset_right = 1913.0
+offset_bottom = 1031.0
+text = "Kojimas: "
+
+[connection signal="pressed" from="Control/ClickerKojimaBtn" to="." method="_on_clicker_kojima_btn_pressed"]
