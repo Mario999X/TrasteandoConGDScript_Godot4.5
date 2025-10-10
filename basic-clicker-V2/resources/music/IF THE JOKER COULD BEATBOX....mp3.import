@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cdt0f8k0ner8v"
+path="res://.godot/imported/IF THE JOKER COULD BEATBOX....mp3-64a27db35d1b84ff1e96e7def223a763.mp3str"
+
+[deps]
+
+source_file="res://resources/music/IF THE JOKER COULD BEATBOX....mp3"
+dest_files=["res://.godot/imported/IF THE JOKER COULD BEATBOX....mp3-64a27db35d1b84ff1e96e7def223a763.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

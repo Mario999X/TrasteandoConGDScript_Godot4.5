@@ -1,7 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://bq8x4u0shruuo"]
+[gd_scene load_steps=3 format=3 uid="uid://bq8x4u0shruuo"]
 
 [ext_resource type="AudioStream" uid="uid://caqlidwdiik28" path="res://resources/music/Duran Duran - INVISIBLE - Music 4 (youtube).mp3" id="1_ous86"]
+[ext_resource type="Script" uid="uid://4dspmec7dgcd" path="res://Scenes/music_player.gd" id="2_kwwjb"]
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer"]
 stream = ExtResource("1_ous86")
 autoplay = true
+script = ExtResource("2_kwwjb")
