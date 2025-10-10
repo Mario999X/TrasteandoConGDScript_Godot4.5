@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://caqlidwdiik28"
+path="res://.godot/imported/Duran Duran - INVISIBLE - Music 4 (youtube).mp3-d3e3678706dc1f9576fe0ed5acee46e3.mp3str"
+
+[deps]
+
+source_file="res://resources/music/Duran Duran - INVISIBLE - Music 4 (youtube).mp3"
+dest_files=["res://.godot/imported/Duran Duran - INVISIBLE - Music 4 (youtube).mp3-d3e3678706dc1f9576fe0ed5acee46e3.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
